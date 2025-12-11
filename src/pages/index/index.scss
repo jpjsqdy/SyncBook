@@ -1,0 +1,154 @@
+.index {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+    padding-bottom: 120px;
+
+    .header {
+        background-color: #2196F3;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .title {
+            font-size: 36px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .actions {
+            display: flex;
+            gap: 20px;
+
+            .action-btn {
+                width: 60px;
+                height: 60px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: rgba(255, 255, 255, 0.2);
+                border-radius: 50%;
+
+                &:active {
+                    background-color: rgba(255, 255, 255, 0.3);
+                }
+
+                .icon {
+                    font-size: 32px;
+                    color: #fff;
+                }
+            }
+        }
+    }
+
+    .summary-card {
+        background: linear-gradient(135deg, #2196F3, #21CBF3);
+        padding: 40px;
+        color: #fff;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+        box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+
+        .range-selector {
+            display: flex;
+            justify-content: center;
+            background-color: rgba(0, 0, 0, 0.1);
+            border-radius: 16px;
+            padding: 4px;
+            margin-bottom: 20px;
+            width: fit-content;
+            margin-left: auto;
+            margin-right: auto;
+
+            .range-item {
+                padding: 10px 20px;
+                font-size: 28px;
+                border-radius: 20px;
+                cursor: pointer;
+                transition: all 0.2s;
+                color: rgba(255, 255, 255, 0.8);
+
+                &.active {
+                    background-color: #fff;
+                    color: #2196F3;
+                    font-weight: bold;
+                    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+                }
+            }
+        }
+
+        .balance-label {
+            font-size: 28px;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+
+        .balance-amount {
+            font-size: 56px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+
+            .stat-item {
+                text-align: center;
+
+                .label {
+                    font-size: 24px;
+                    opacity: 0.8;
+                    margin-bottom: 5px;
+                }
+
+                .amount {
+                    font-size: 32px;
+                    font-weight: bold;
+                }
+            }
+        }
+    }
+
+    .content {
+        flex: 1;
+    }
+}
+
+.add-btn {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #2196F3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+    z-index: 100;
+
+    .icon {
+        font-size: 60px;
+        color: #fff;
+        line-height: 1;
+        margin-top: -5px;
+    }
+}
+
+// H5 桌面端适配
+@media screen and (min-width: 768px) {
+    .index {
+        max-width: 414px;
+        margin: 0 auto;
+        box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+        position: relative;
+    }
+
+    .add-btn {
+        // 在容器内定位
+        right: 20px;
+        bottom: 20px;
+    }
+}
